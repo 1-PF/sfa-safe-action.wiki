@@ -1,1 +1,1 @@
-wery new page
+very new page
